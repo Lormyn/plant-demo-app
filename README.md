@@ -50,16 +50,6 @@ Open [http://localhost:3000](http://localhost:3000) to see the app.
 4. **Click Generate** to create your image
 5. **Download** the result in PNG or JPEG format
 
-## Branch: `google_api_key`
-
-This branch simplifies the configuration by using a single `GOOGLE_API_KEY` for all models instead of separate Vertex AI and Google GenAI configurations.
-
-### Changes from main
-
-- Unified SDK: Uses `@google/genai` for all models
-- Simplified environment: Single `GOOGLE_API_KEY` variable
-- Response modality: Configured for image-only output
-
 ## Tech Stack
 
 - **Framework**: Next.js 16
